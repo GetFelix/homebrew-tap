@@ -5,23 +5,23 @@ class Felixctl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/GetFelix/felix/releases/download/v0.8.0/felixctl-v0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "63c971d832c9d0b243996841f64959cb022b99737ac9e201cb855854e227a601"
+      url "https://github.com/GetFelix/felix/releases/download/v0.8.1/felixctl-v0.8.1-aarch64-apple-darwin.tar.gz"
+      sha256 "e9ccda08be86996f56f69d5a561a668c39f8fa8efde87a5e1cafeac3081f0b32"
     end
     on_intel do
-      url "https://github.com/GetFelix/felix/releases/download/v0.8.0/felixctl-v0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1b0f115db95ca9640bd691fe61d87df4453c08c8410871a37dbff786b7f7b4e6"
+      url "https://github.com/GetFelix/felix/releases/download/v0.8.1/felixctl-v0.8.1-x86_64-apple-darwin.tar.gz"
+      sha256 "d41ad6361d050c6559621700e4d4fb6d7f49659c65d7107bbc2d0e292dbf7658"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/GetFelix/felix/releases/download/v0.8.0/felixctl-v0.8.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a385f2116e2f23677e57d2a98a0189e29fe32d92e8fd7bfef300b46d293016c7"
+      url "https://github.com/GetFelix/felix/releases/download/v0.8.1/felixctl-v0.8.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "75ec024b4fb10fb9a75e741afde33facf7b417e6411f9fd237a14a63e56e0944"
     end
     on_intel do
-      url "https://github.com/GetFelix/felix/releases/download/v0.8.0/felixctl-v0.8.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "72dc79e661d00ff60447caa4a2e988940635e3f55da44e36266458e915007b2d"
+      url "https://github.com/GetFelix/felix/releases/download/v0.8.1/felixctl-v0.8.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "da307ea9515cebd22e084348809a2dfc5988177db14f0d60f754be0a911c7193"
     end
   end
 
